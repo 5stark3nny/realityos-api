@@ -62,6 +62,7 @@ app.get('/api/health', async (_req, res) => {
 });
 
 app.use('/api/auth', authLimiter, require('./routes/auth'));
+app.use('/api/plans', require('./routes/plans'));
 
 const port = Number(process.env.PORT || 4000);
 app.listen(port, () => console.log(`RealityOS API listening on port ${port}`));
